@@ -30,3 +30,27 @@
 *.exe
 *.out
 *.app
+# Fichiers et dossiers Qt Creator
+*.pro.user
+*.qbs.user
+*.qmlc
+*.jsc
+build-*/
+
+# Fichiers temporaires OS
+.DS_Store
+Thumbs.db 
+
+# Ignorer fichiers generes automatiquement
+*.autosave
+*.tmp
+
+# Fichiers binaires 
+*.o 
+*.obj
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
